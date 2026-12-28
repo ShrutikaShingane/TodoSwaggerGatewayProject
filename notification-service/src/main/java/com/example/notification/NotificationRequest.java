@@ -1,0 +1,2 @@
+package com.example.notification;
+public class NotificationRequest { private Long todoId; private String title; private String email; public Long getTodoId(){return todoId;} public void setTodoId(Long v){todoId=v;} public String getTitle(){return title;} public void setTitle(String v){title=v;} public String getEmail(){return email;} public void setEmail(String v){email=v;} }

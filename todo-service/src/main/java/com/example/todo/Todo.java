@@ -1,0 +1,2 @@
+package com.example.todo;
+public class Todo { private Long id; private String title; public Todo(){} public Todo(Long id,String title){this.id=id;this.title=title;} public Long getId(){return id;} public void setId(Long v){id=v;} public String getTitle(){return title;} public void setTitle(String v){title=v;} }
